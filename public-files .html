@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang=ja>
+<head>
+    <title>public files</title>
+    <meta charset="UTF-8">
+</head>
+<body>
+    <div id="input_pass" style="display: block;">
+        <h2>password?</h2>
+        <input id="input_password">
+        <button id="checkBtn">Go</button>
+        <p id="wrongpass" style="display: none">パスワードが違います</p>
+    </div>
+    
+    <div id="safepass" style="display: none;">
+        <h3>public_files</h3>
+        <p><a href="https://www.mediafire.com/file/zsvgypv8ck45eci/Kokotan-public.py/file" target="_blank" rel="noopener noreferrer">Kokotan-public.py</a></p>
+        
+        <p><a href="https://www.mediafire.com/file/lvvoelun9tu9vz9/miraiseedJapanese-public.py/file" target="_blank" rel="noopener                         noreferrer">miraiseedJapanese.py</a></p>
+        <p><a href="https://www.mediafire.com/file/ywle3f7ewfnnz1y/miraiseedMath-public.py/file" target="_blank" rel="noopener noreferrer">miraiseedMath.py</a></p>
+        <p><a href="https://www.mediafire.com/file/phjeirsp5sbgtyk/miraiseedEnglish-public.py/file" target="_blank" rel="noopener noreferrer">miraiseedEnglish.py</a></p>
+        <p><a href="https://www.mediafire.com/file/tsd6q41f6spuhb9/miraiseedSocial-studies-public.py/file" target="_blank" rel="noopener noreferrer">miraiseedSocial-studies.py</a></p>
+        <p><a href="https://www.mediafire.com/file/wz01eg7tbi0okou/miraiseedSocial-studies-history-public.py/file" target="_blank" rel="noopener noreferrer">miraiseedSocial-studies-history.py</a></p>
+        <p><a href="https://www.mediafire.com/file/qk4sbw53qd4bdui/miraiseedScience-public.py/file" target="_blank" rel="noopener noreferrer">miraiseedScience.py</a></p>
+        <p><a href="https://www.mediafire.com/file/jsalrc19ib9zu5p/prompt.md/file" target="_blank" rel="noopener noreferrer"></a>pronpt.md</p>
+    </div>
+
+    <script>
+        const correctPassword="1234"; 
+
+        document.getElementById("checkBtn").addEventListener("click", function() {
+            const userInput = document.getElementById("input_password").value;
+            const passElem = document.getElementById("input_pass");
+            const wrongElem = document.getElementById("wrongpass");
+            const safeElem = document.getElementById("safepass");
+            
+            if(userInput === correctPassword){
+                passElem.style.display = "none";
+                safeElem.style.display = "block";
+            } else {
+                passElem.style.display = "none";
+                wrongElem.style.display = "block";
+            }
+        });
+    </script>
+</body>
+</html>
